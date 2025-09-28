@@ -1,0 +1,33 @@
+/* * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+} */
+
+.header {
+  display: flex;
+  height: 60px;
+  margin: 0 auto;
+  padding: 20px 40px;
+  justify-content: space-between;
+  max-width: 1200px;
+}
+
+.navbar {
+  justify-content: space-between;
+}
+.nav-list {
+  display: flex;
+  list-style: none;
+}
+
+.nav-list li {
+  margin: 0 15px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: gray;
+  font-size: 20px;
+  cursor: pointer;
+}
